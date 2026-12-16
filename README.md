@@ -1,6 +1,6 @@
 # Klon Demo 1.9
 
-Klon is a live electronic instrument for Android and Windows. Start a loop, move a note, and change the sound while the rhythm keeps playing. The demo gives you **45 minutes per session** and lets you save your work when the timer runs out.
+Klon is a live electronic instrument for Android, Windows and iOS. Start a loop, move a note, and change the sound while the rhythm keeps playing. The demo gives you **45 minutes per session** and lets you save your work when the timer runs out.
 
 ## Download
 
@@ -8,12 +8,21 @@ Klon is a live electronic instrument for Android and Windows. Start a loop, move
 | --- | --- | --- |
 | Android | [Get the APK · 2.3 MiB](https://github.com/rajkostojanovic/Klon-Demo/releases/download/v1.9/Klon-Demo-1.9-Android.apk) | Android 9 or later, ARMv7 or ARM64, up-to-date Android System WebView |
 | Windows | [Get the ZIP · 218 MiB](https://github.com/rajkostojanovic/Klon-Demo/releases/download/v1.9/Klon-Demo-1.9-Windows-x64.zip) | Windows x64 |
+| iOS preview | [Get the unsigned IPA](https://github.com/rajkostojanovic/Klon-Demo/releases/download/v1.9/Klon-Demo-1.9-iOS18-unsigned.ipa) | iOS 18 or later, personal signing required |
 
 Use the links above or visit [Releases for downloads and SHA-256 checksums](https://github.com/rajkostojanovic/Klon-Demo/releases/tag/v1.9). GitHub’s **Code → Download ZIP** contains only this guide.
 
 **Android** — Open the APK on your device and choose **Install**. If prompted, allow installation from the app you used to open the APK. You can turn that permission off again afterward. Klon Demo can run alongside the full version of Klon.
 
 **Windows** — Extract the entire ZIP and open **Klon Demo.exe**. Keep the `_internal` folder beside it. No installer or separate Python installation is needed.
+
+## iOS 18 and later · Preview
+
+[Download the unsigned iPhone and iPad IPA](https://github.com/rajkostojanovic/Klon-Demo/releases/download/v1.9/Klon-Demo-1.9-iOS18-unsigned.ipa). This file needs signing before installation. You can use [AltStore Classic](https://faq.altstore.io/altstore-classic/your-altstore) with a computer and a free Apple Account. After signing and installing the IPA, refresh the app within seven days to keep it available.
+
+The 45-minute session includes time spent paused or in the background. When the session ends, save your project in Files. Quit the app from the app switcher and reopen it for another session.
+
+This preview uses the system audio output. Separate headphone preview and ZIP project bundles are unavailable. Save projects as JSON and keep the original sample files so you can locate them again when reopening. Tested on an iPhone 16 Pro simulator running iOS 18.5. Physical device playback and installation still need verification.
 
 ## Play your first loop
 
