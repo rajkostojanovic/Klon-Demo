@@ -18,7 +18,19 @@ Use the links above or visit [Releases for downloads and SHA-256 checksums](http
 
 ## iOS 18 and later · Preview
 
-[Download the unsigned iPhone and iPad IPA](https://github.com/rajkostojanovic/Klon-Demo/releases/download/v1.9/Klon-Demo-1.9-iOS18-unsigned.ipa). This file needs signing before installation. You can use [AltStore Classic](https://faq.altstore.io/altstore-classic/your-altstore) with a computer and a free Apple Account. After signing and installing the IPA, refresh the app within seven days to keep it available.
+### Install from a Windows PC
+
+The IPA requires signing. You can use AltStore Classic with a free Apple Account.
+
+1. Follow the [AltServer Windows setup guide](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows) to install iTunes and AltServer on your PC.
+2. Connect your unlocked iPhone or iPad by USB, trust the computer and enable Wi-Fi sync in iTunes.
+3. In the Windows system tray, choose **AltServer → Install AltStore** and select your device. Sign in when prompted.
+4. On the device, trust your developer profile under **Settings → General → VPN & Device Management**. Enable **Developer Mode** under **Settings → Privacy & Security** and restart when prompted.
+5. On the device, [download the Klon Demo IPA](https://github.com/rajkostojanovic/Klon-Demo/releases/download/v1.9/Klon-Demo-1.9-iOS18-unsigned.ipa) to Files. Open **AltStore → My Apps → +** and select the IPA. Keep AltServer running during installation.
+
+With a free Apple Account, [refresh your apps](https://faq.altstore.io/altstore-classic/your-altstore) before seven days have passed. Connect to the same Wi-Fi network as the PC running AltServer and tap **My Apps → Refresh All**.
+
+### Sessions and project files
 
 The 45-minute session includes time spent paused or in the background. When the session ends, save your project in Files. Quit the app from the app switcher and reopen it for another session.
 
